@@ -1,0 +1,14 @@
+# 密钥与登录态，切勿提交
+config.json
+auth.json
+.userdata/
+answer_bank.json
+
+# 运行产物
+test_run.log
+.playwright-mcp/
+__pycache__/
+*.pyc
+
+# 本地工具/IDE 配置
+.claude/

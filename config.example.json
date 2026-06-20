@@ -1,0 +1,9 @@
+{
+  "ai": {
+    "enabled": true,
+    "base_url": "https://your-openai-compatible-gateway/v1",
+    "api_key": "sk-xxxxxxxxxxxxxxxx",
+    "model": "gpt-4o-mini",
+    "temperature": 0
+  }
+}
